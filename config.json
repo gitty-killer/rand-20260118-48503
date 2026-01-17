@@ -1,0 +1,13 @@
+{
+  "project_title": "Event Attendance Tracker",
+  "goal": "Evaluate attendance levels and highlight engagement gaps.",
+  "entity_name": "session",
+  "amount_label": "attendees",
+  "score_label": "engagement_score",
+  "categories": [
+    "keynote",
+    "workshop",
+    "panel",
+    "networking"
+  ]
+}
